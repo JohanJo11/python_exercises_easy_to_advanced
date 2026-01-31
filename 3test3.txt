@@ -1,0 +1,24 @@
+3
+16
+18
+apple
+banana
+orange
+kiwi	orange
+kiwi
+orange
+apple
+12orange
+orange
+macarena
+apple
+apple
+apple
+orange
+banana1
+42 56 as
+32
+100
+1000000
+a1000
+20000

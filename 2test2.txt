@@ -1,0 +1,17 @@
+2
+16
+18
+apple
+banana
+orange
+kiwi	orange
+kiwi
+orange
+apple
+12orange
+orange
+macarena
+
+orange
+
+banana
